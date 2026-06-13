@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="TDI.vcxproj" Id="52e8f8d1-3eee-43d4-a55f-21e4a676a997" />
+</Solution>

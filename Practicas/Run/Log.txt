@@ -1,0 +1,14 @@
+TDI E (C_Image_BMP,  636) File doesn't exist : Introduzca
+TDI E (C_Matrix,  125) Can't create matrix. Not enough memory
+TDI E (C_Matrix,  346) Error creating temporary matrix
+TDI E (C_Image_BMP,  233) Can't write an empty matrix
+TDI E (C_Matrix,  125) Can't create matrix. Not enough memory
+TDI E (C_Matrix,  346) Error creating temporary matrix
+TDI E (C_Image_BMP,  233) Can't write an empty matrix
+TDI E (C_Matrix,  125) Can't create matrix. Not enough memory
+TDI E (C_Matrix,  346) Error creating temporary matrix
+TDI E (C_Image_BMP,  233) Can't write an empty matrix
+TDI E (C_Matrix,  125) Can't create matrix. Not enough memory
+TDI E (C_Matrix,  346) Error creating temporary matrix
+TDI E (C_Image_BMP,  233) Can't write an empty matrix
+TDI E (C_Image_BMP,  636) File doesn't exist : "C:\Users\victo\Desktop\TDI\Practicas\TDI\Run\Atardecer.bmp"
